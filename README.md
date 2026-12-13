@@ -1,3 +1,5 @@
+This README records which problems I tried to understand. Many parts came from reading solutions, but I understand where every answer comes from and note what direction each approach took my learning.
+
 # Leetcode
 Collection of LeetCode questions to ace the coding interview! - Created using [LeetHub-3.0](https://github.com/raphaelheinz/LeetHub-3.0)
 

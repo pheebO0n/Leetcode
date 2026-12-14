@@ -10,6 +10,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [0009-palindrome-number](https://github.com/pheebO0n/Leetcode/tree/main/0009-palindrome-number/) | Easy |
 | [0013-roman-to-integer](https://github.com/pheebO0n/Leetcode/tree/master/0013-roman-to-integer) |
+| [0069-sqrtx](https://github.com/pheebO0n/Leetcode/tree/master/0069-sqrtx) |
 ## Array
 |  |
 | ------- |
@@ -23,4 +24,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/pheebO0n/Leetcode/tree/master/0013-roman-to-integer) |
+## Binary Search
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/pheebO0n/Leetcode/tree/master/0069-sqrtx) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/pheebO0n/Leetcode/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->

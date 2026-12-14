@@ -12,6 +12,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0013-roman-to-integer](https://github.com/pheebO0n/Leetcode/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/pheebO0n/Leetcode/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/pheebO0n/Leetcode/tree/master/0069-sqrtx) |
+| [0070-climbing-stairs](https://github.com/pheebO0n/Leetcode/tree/master/0070-climbing-stairs) |
 | [0231-power-of-two](https://github.com/pheebO0n/Leetcode/tree/master/0231-power-of-two) |
 | [0263-ugly-number](https://github.com/pheebO0n/Leetcode/tree/master/0263-ugly-number) |
 ## Array
@@ -44,4 +45,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/pheebO0n/Leetcode/tree/master/0231-power-of-two) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/pheebO0n/Leetcode/tree/master/0070-climbing-stairs) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/pheebO0n/Leetcode/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->

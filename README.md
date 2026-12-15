@@ -15,6 +15,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0070-climbing-stairs](https://github.com/pheebO0n/Leetcode/tree/master/0070-climbing-stairs) |
 | [0231-power-of-two](https://github.com/pheebO0n/Leetcode/tree/master/0231-power-of-two) |
 | [0263-ugly-number](https://github.com/pheebO0n/Leetcode/tree/master/0263-ugly-number) |
+| [0507-perfect-number](https://github.com/pheebO0n/Leetcode/tree/master/0507-perfect-number) |
 | [1013-fibonacci-number](https://github.com/pheebO0n/Leetcode/tree/master/1013-fibonacci-number) |
 ## Array
 |  |

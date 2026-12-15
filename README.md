@@ -23,6 +23,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0001-two-sum](https://github.com/pheebO0n/Leetcode/tree/main/0001-two-sum/) | Easy |
 | [0014-longest-common-prefix](https://github.com/pheebO0n/Leetcode/tree/master/0014-longest-common-prefix) |
 | [0066-plus-one](https://github.com/pheebO0n/Leetcode/tree/master/0066-plus-one) |
+| [0118-pascals-triangle](https://github.com/pheebO0n/Leetcode/tree/master/0118-pascals-triangle) |
 ## Hash Table
 |  |
 | ------- |
@@ -54,6 +55,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/pheebO0n/Leetcode/tree/master/0070-climbing-stairs) |
+| [0118-pascals-triangle](https://github.com/pheebO0n/Leetcode/tree/master/0118-pascals-triangle) |
 | [1013-fibonacci-number](https://github.com/pheebO0n/Leetcode/tree/master/1013-fibonacci-number) |
 ## Memoization
 |  |

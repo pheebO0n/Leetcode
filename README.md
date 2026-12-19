@@ -13,6 +13,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0066-plus-one](https://github.com/pheebO0n/Leetcode/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/pheebO0n/Leetcode/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/pheebO0n/Leetcode/tree/master/0070-climbing-stairs) |
+| [0171-excel-sheet-column-number](https://github.com/pheebO0n/Leetcode/tree/master/0171-excel-sheet-column-number) |
 | [0231-power-of-two](https://github.com/pheebO0n/Leetcode/tree/master/0231-power-of-two) |
 | [0263-ugly-number](https://github.com/pheebO0n/Leetcode/tree/master/0263-ugly-number) |
 | [0507-perfect-number](https://github.com/pheebO0n/Leetcode/tree/master/0507-perfect-number) |
@@ -36,6 +37,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0014-longest-common-prefix](https://github.com/pheebO0n/Leetcode/tree/master/0014-longest-common-prefix) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/pheebO0n/Leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0125-valid-palindrome](https://github.com/pheebO0n/Leetcode/tree/master/0125-valid-palindrome) |
+| [0171-excel-sheet-column-number](https://github.com/pheebO0n/Leetcode/tree/master/0171-excel-sheet-column-number) |
 | [1205-defanging-an-ip-address](https://github.com/pheebO0n/Leetcode/tree/master/1205-defanging-an-ip-address) |
 ## Binary Search
 |  |
@@ -82,11 +84,11 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/pheebO0n/Leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
-## KnuthÃÂ¢ÃÂÃÂMorrisÃÂ¢ÃÂÃÂPratt Algorithm
+## KnuthÃÂÃÂ¢ÃÂÃÂÃÂÃÂMorrisÃÂÃÂ¢ÃÂÃÂÃÂÃÂPratt Algorithm
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/pheebO0n/Leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
-## BoyerÃÂ¢ÃÂÃÂMoore String-Search Algorithm
+## BoyerÃÂÃÂ¢ÃÂÃÂÃÂÃÂMoore String-Search Algorithm
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/pheebO0n/Leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
